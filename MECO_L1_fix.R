@@ -3,7 +3,11 @@
 # 4 Oct 2024
 
 # Load MECO V1.1 or V1.2 L1 joint_data_trimmed dataset
-load("./data/eye_tracking_data/joint_data_trimmed.rda")
+if (file.exists("data/eye_tracking_data/joint_data_trimmed.rda")) {
+  load("data/eye_tracking_data/joint_data_trimmed.rda")
+} else {
+  load("joint_data_trimmed.rda")
+}
 
 # Identify non-unique IDs based on the Trial ID and IA Number columns (trialid, ianum)  
 # We are ignoring Sentence Number (sentnum) errors.
