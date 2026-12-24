@@ -2,6 +2,12 @@
 
 This repository contains the code used for the paper ["On The Role of Context in Reading Time Prediction"](https://arxiv.org/abs/2409.08160), accepted to EMNLP 2024 as a main conference short paper.
 
+## Schütt test
+
+Run `Rscript --vanilla schutt/run.R` from this directory to reproduce all 360
+model comparisons with base R. See the [manual](schutt/README.md) for a worked
+example and the [saved data](data/README.md) for the results and figures.
+
 ## Data preprocessing 
 
 We use version 1.2 of the MECO dataset, stored in `joint_data_trimmed.rda`. However, an off-by-one issue was detected in the trial, sentence and word (interest area) ID
