@@ -15,6 +15,9 @@ The analyses discussed in the paper can be found in `analysis.Rmd`.
 
 ### Schütt two-factor bootstrap
 
+The [data guide](data/README.md) describes the output files, model order
+and checks for the completed analysis.
+
 Run `Rscript --vanilla analysis_disagg_schutt.R` from the repository root with
 `dplyr`, `tidyr`, `ggplot2`, `relaimpo` and `mgcv` installed. The script reads
 `merged_data_no_zero_disagg/` and writes tables and checkpoints to
